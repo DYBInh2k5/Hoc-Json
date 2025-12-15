@@ -1,0 +1,2 @@
+1. JSON là gì?
+JSON (JavaScript Object Notation) là một định dạng dữ liệu có cấu trúc dễ đọc và ghi bởi con người, đồng thời dễ phân tích và sinh bởi máy. Nó thường được sử dụng để trao đổi dữ liệu giữa máy khách và máy chủ.

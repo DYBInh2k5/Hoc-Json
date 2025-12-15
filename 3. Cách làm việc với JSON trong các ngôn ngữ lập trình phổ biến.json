@@ -1,0 +1,98 @@
+//3.1. JavaScript
+//Trong JavaScript, việc chuyển đổi giữa JSON và đối tượng (object) là rất phổ biến.
+
+//Chuyển đổi từ JSON sang Object://
+
+const jsonString = '{"name": "John", "age": 30}';
+const obj = JSON.parse(jsonString);
+console.log(obj.name); // Output: John
+
+//Chuyển đổi từ Object sang JSON:
+
+const person = { name: "Alice", age: 25 };
+const jsonString = JSON.stringify(person);
+console.log(jsonString); // Output: {"name":"Alice","age":25}
+
+//3.2. Python
+//Trong Python, bạn sử dụng thư viện json.
+
+//Chuyển đổi từ JSON sang Python Dictionary:
+
+import json
+
+json_string = '{"name": "John", "age": 30}'
+data = json.loads(json_string)
+print(data['name'])  # Output: John
+
+//Chuyển đổi từ Python Dictionary sang JSON:
+
+import json
+
+person = {"name": "Alice", "age": 25}
+json_string = json.dumps(person)
+print(json_string)  # Output: {"name": "Alice", "age": 25}
+
+//3.3. Java
+//Java hỗ trợ làm việc với JSON thông qua các thư viện như org.json hoặc Gson.
+
+//Sử dụng org.json để phân tích JSON:
+
+import org.json.JSONObject;
+
+public class Main {
+    public static void main(String[] args) {
+        String jsonString = "{\"name\": \"John\", \"age\": 30}";
+        JSONObject obj = new JSONObject(jsonString);
+        System.out.println(obj.getString("name")); // Output: John
+    }
+}
+
+//Sử dụng Gson để chuyển đổi Object sang JSON và ngược lại:
+import com.google.gson.Gson;
+
+public class Main {
+    public static void main(String[] args) {
+        Gson gson = new Gson();
+        
+        // Chuyển từ JSON sang Object
+        String jsonString = "{\"name\": \"John\", \"age\": 30}";
+        Person person = gson.fromJson(jsonString, Person.class);
+        System.out.println(person.name); // Output: John
+
+        // Chuyển từ Object sang JSON
+        Person newPerson = new Person("Alice", 25);
+        String jsonOutput = gson.toJson(newPerson);
+        System.out.println(jsonOutput); // Output: {"name":"Alice","age":25}
+    }
+}
+
+class Person {
+    String name;
+    int age;
+
+    Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+//3.4. C#
+//Trong C#, bạn sử dụng thư viện Newtonsoft.Json.
+
+//Chuyển đổi từ JSON sang Object:
+
+using Newtonsoft.Json;
+
+string jsonString = "{\"name\": \"John\", \"age\": 30}";
+var person = JsonConvert.DeserializeObject<Person>(jsonString);
+Console.WriteLine(person.Name); // Output: John
+
+public class Person {
+    public string Name { get; set; }
+    public int Age { get; set; }
+}
+//Chuyển đổi từ Object sang JSON:
+using Newtonsoft.Json;
+
+var person = new Person { Name = "Alice", Age = 25 };
+string jsonString = JsonConvert.SerializeObject(person);
+Console.WriteLine(jsonString); // Output: {"Name":"Alice","Age":25}

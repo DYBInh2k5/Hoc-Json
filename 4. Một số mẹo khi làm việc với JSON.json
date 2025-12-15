@@ -1,0 +1,4 @@
+//Kiểm tra lỗi: Khi phân tích cú pháp JSON, hãy luôn kiểm tra lỗi để xử lý các dữ liệu không hợp lệ.
+//Định dạng đẹp (Pretty Print): Sử dụng các công cụ hoặc tùy chọn để in JSON theo định dạng dễ đọc.
+//Python: json.dumps(data, indent=4)
+//JavaScript: JSON.stringify(data, null, 2)

@@ -1,0 +1,16 @@
+//JSON gồm các cặp key: value.
+Các cặp được phân cách bằng dấu phẩy ,.
+Dữ liệu có thể là chuỗi (string), số (number), đối tượng (object), mảng (array), true, false, hoặc null.//
+
+
+{
+    "name": "John",
+    "age": 30,
+    "isEmployee": true,
+    "skills": ["JavaScript", "Python", "Java"],
+    "address": {
+      "street": "123 Main St",
+      "city": "New York"
+    }
+  }
+  
